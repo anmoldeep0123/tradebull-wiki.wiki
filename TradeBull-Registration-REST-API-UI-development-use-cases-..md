@@ -1,5 +1,7 @@
 Note : 
 In request body : "pt" means planType , "prd" means Period or Duration. Rest fields are self explanatory.
+supported "pt" fields are "FREE_TIER" and "BASIC_TIER"  - with "FREE_TIER" , "prd" value should be 15.
+
 In. response body "cusId" is customerId and "sts" is onboarding status(Onboarding Lifecycle Management). Rest fields are self explanatory.
 Refer : https://tradebullz.in:61987/ for Real time working.
 
