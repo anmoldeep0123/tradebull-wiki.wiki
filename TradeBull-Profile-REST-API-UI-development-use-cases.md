@@ -52,3 +52,8 @@ X-Content-Type-Options: nosniff
 X-XSS-Protection: 1; mode=block
 ----------------------------------------------------------------------------------------------
 
+
+Validations:
+FN and LN support for alphabets and space in-between but not the beginning or end
+Gender is Choice
+DOB - The age should minimum of 10yrs old for the user, below that and current and future is to be invalidated.
