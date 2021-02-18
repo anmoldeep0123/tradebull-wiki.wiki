@@ -32,7 +32,7 @@ Accept-Language: en-US,en;q=0.9
 Cookie: TBSESSIONID=e9df9354-1bf7-4282-b121-b71b02014c81
 
 
-Response------
+Response ------
 
 {"redirectTo":null,"status":"SUCCESS","status_message":"Profile persisted successfully","response":{"sts":"PROFILE"}}
 
