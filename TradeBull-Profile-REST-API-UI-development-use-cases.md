@@ -36,6 +36,19 @@ Response------
 
 {"redirectTo":null,"status":"SUCCESS","status_message":"Profile persisted successfully","response":{"sts":"PROFILE"}}
 
-
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Connection: keep-alive
+Content-Type: application/json
+Date: Thu, 18 Feb 2021 11:19:35 GMT
+Expires: 0
+Keep-Alive: timeout=60
+Pragma: no-cache
+Strict-Transport-Security: max-age=31536000 ; includeSubDomains
+Transfer-Encoding: chunked
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
 ----------------------------------------------------------------------------------------------
 
