@@ -1,6 +1,6 @@
 Reset Password
 
-1. When we click on Forgot Password in the Login Page we are redirected to Reset Password Page where we take Email in this page## 
+## 1. When we click on Forgot Password in the Login Page we are redirected to Reset Password Page where we take Email in this page
 
 General
 
