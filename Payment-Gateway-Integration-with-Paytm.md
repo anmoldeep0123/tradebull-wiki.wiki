@@ -7,7 +7,7 @@
 6. Channel ID (For Mobile Apps) - WAP
 
 
-## Configure WebHook URL 
+## Configure WebHook URL (in our application)
 
 1. Payment Notification URL  
 2. Refund Notification URL
