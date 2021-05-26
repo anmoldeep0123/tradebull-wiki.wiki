@@ -1,4 +1,4 @@
-Production API Details## 
+## Production API Details 
 Merchant ID - eYetqy33672405053494
 Merchant Key - U2mIou7#jDQZMJJs
 Website - DEFAULT
@@ -7,7 +7,7 @@ Channel ID (For Website) - WEB
 Channel ID (For Mobile Apps) - WAP
 
 
-Configure WebHook URL ## 
+## Configure WebHook URL 
 
 Payment Notification URL  
 Refund Notification URL
