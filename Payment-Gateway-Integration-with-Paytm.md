@@ -1,19 +1,19 @@
 ## Production API Details 
-Merchant ID - eYetqy33672405053494
-Merchant Key - U2mIou7#jDQZMJJs
-Website - DEFAULT
-Industry Type - Retail
-Channel ID (For Website) - WEB
-Channel ID (For Mobile Apps) - WAP
+1. Merchant ID - eYetqy33672405053494
+2. Merchant Key - U2mIou7#jDQZMJJs
+3. Website - DEFAULT
+4. Industry Type - Retail
+5. Channel ID (For Website) - WEB
+6. Channel ID (For Mobile Apps) - WAP
 
 
 ## Configure WebHook URL 
 
-Payment Notification URL  
-Refund Notification URL
-Refund Initiate
-Charge Back Notify
-Subscription Pre notify
+1. Payment Notification URL  
+2. Refund Notification URL
+3. Refund Initiate
+4. Charge Back Notify
+5. Subscription Pre notify
 
 Testing documentation - https://developer.paytm.com/docs/test-instruments/testing-integration/
 
