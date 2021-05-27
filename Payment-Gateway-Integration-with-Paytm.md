@@ -1,3 +1,13 @@
+## Testing (Staging) API Details
+1. Test Merchant ID -- GBirNP37444491590756
+2. Test Merchant Key -- _2UTkd%%1qQ3GWCb
+3. Website -- WEBSTAGING
+4. Industry Type -- Retail
+5. Channel ID (For Website) -- WEB
+6. Channel ID (For Mobile Apps) -- WAP
+
+
+
 ## Production API Details 
 1. Merchant ID - eYetqy33672405053494
 2. Merchant Key - U2mIou7#jDQZMJJs
