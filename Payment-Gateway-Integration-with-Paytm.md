@@ -1,3 +1,11 @@
+###  We need to integrate below
+1. Take payment (for UPI collect request also) and confirmation (using all cards and UPI) , have orderid for each order on our end and capture the Tx details from Paytm into our DB
+2. Refund 
+3. Cancel Order
+
+
+
+
 ## Testing (Staging) API Details
 1. Test Merchant ID -- GBirNP37444491590756
 2. Test Merchant Key -- _2UTkd%%1qQ3GWCb
