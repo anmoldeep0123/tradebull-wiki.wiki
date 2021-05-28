@@ -37,3 +37,16 @@ Testing documentation - https://developer.paytm.com/docs/test-instruments/testin
 
 Youtube help for node.js integration with Paytm - https://www.youtube.com/watch?v=6KlOCtb-UMg
                                                   https://www.youtube.com/watch?v=s7GyXQdAQ_Q
+
+                                     Another1 -- Part 1: https://www.youtube.com/watch?v=GY_ghxD8FvU
+                                                 Part 2: https://www.youtube.com/watch?v=ROTQVnUvGK4
+
+
+### For implementation of API:
+**Show Payment Page : https://developer.paytm.com/docs/show-payment-page/?ref=payments** (This gives flow of of the flow works)
+
+API's to Implement from Paytm:
+1. Initiate Transaction: https://developer.paytm.com/docs/api/initiate-transaction-api/?ref=payments
+   The Request and Response code required for Node Implementation is also given
+
+2. Fetch Payment Options: https://developer.paytm.com/docs/api/v2/fetch-payment-options-api/?ref=payments
