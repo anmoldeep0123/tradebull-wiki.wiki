@@ -42,7 +42,7 @@ Youtube help for node.js integration with Paytm - https://www.youtube.com/watch?
                                                  Part 2: https://www.youtube.com/watch?v=ROTQVnUvGK4
 
 
-### For implementation of API:
+### For implementation of API demo: https://developer.paytm.com/docs/js-checkout/?ref=jsCheckoutDoc#Demo
 **Show Payment Page : https://developer.paytm.com/docs/show-payment-page/?ref=payments** (This gives flow of of the flow works)
 
 API's to Implement from Paytm:
